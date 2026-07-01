@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/wRate">
+        <file>logo-oilsim.png</file>
+    </qresource>
+</RCC>
