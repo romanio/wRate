@@ -69,6 +69,8 @@ bool gaussianElimination(Matrix& matrix, QVector<double>& solution) {
 double IntegrationRomberg(std::function<double(double)> func, double lower_limit, double upper_limit, int n_max, double epsilon) {
     std::vector<std::vector<double>> R(n_max, std::vector<double>(n_max));
 
+    if (lower_limit == 0) lower_limit = 1e-9;
+
     double h = upper_limit - lower_limit;
 
     // First step: Trapezoidal rule with 1 segment
